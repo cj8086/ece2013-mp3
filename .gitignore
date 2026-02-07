@@ -1,0 +1,151 @@
+# part1 的 .npy 文件太大，不宜提交到 Git 仓库
+part1/data/*.npy
+
+# --- Python 字节码和编译文件 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# --- 包分发和构建产物 ---
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# --- Python 虚拟环境 ---
+# 常见虚拟环境目录名
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venvs/
+virtualenv/
+venv3/
+.env/  # 通常用于环境变量，但也可能包含虚拟环境
+
+# --- 安装日志和缓存 ---
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- 单元测试/覆盖率报告和缓存 ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# --- 日志文件 ---
+*.log
+
+# --- 特定框架相关文件 ---
+# Django
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask
+instance/
+.webassets-cache
+
+# PyInstaller
+*.manifest
+*.spec
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# --- IDE 和编辑器配置 ---
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# 其他编辑器
+.ropeproject
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+
+# --- 操作系统生成的文件 ---
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+[Tt]humbs.db
+
+
+data/*
+!data/.gitkeep  # 使用此规则可保留空的data目录结构
+model/*
+!model/.gitkeep  # 使用此规则可保留空的model目录结构
+checkpoints/
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.onnx
+*.pb
+
+# --- 类型检查器缓存 ---
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# --- 压缩包和打包文件 ---
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# --- 自定义 ---
+output/

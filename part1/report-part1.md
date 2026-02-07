@@ -1,0 +1,2 @@
+## Requirements
+Report average classification rate, the classification rate for each class and the confusion matrix. For each class, show the test examples from that class that have the highest and lowest posterior probabilities according to your classifier. Show the ten visualization plots both feature likelihoods.
